@@ -1,0 +1,31 @@
+{
+  "schema": "apparatus-route/2",
+  "mode": "route",
+  "title": "Synthetic Technical Route (Demo)",
+  "subtitle": "Smallest complete model: 4 steps, 4 links, 1 recycle loop. Synthetic demo, not a benchmark case.",
+  "langs": "bi",
+  "sources": [
+    {"id": "S1", "locator": "demo.md L3", "quote": "precursor slurry is mixed before synthesis"},
+    {"id": "S2", "locator": "demo.md L6", "quote": "the catalyst batch goes to the activity rig"},
+    {"id": "S3", "locator": "demo.md L9", "quote": "conversion metrics are logged after each run"},
+    {"id": "S4", "locator": "demo.md L12", "quote": "if the target is missed, refine the recipe"}
+  ],
+  "nodes": [
+    {"id": "prep", "label": "Precursor Preparation", "group": "Stage 1", "shape": "capsule", "order": 1, "step": "1", "source": "S1"},
+    {"id": "synth", "label": "Catalyst Synthesis", "group": "Stage 1", "shape": "rounded", "order": 2, "step": "2", "source": "S1"},
+    {"id": "eval", "label": "Activity & Stability Test", "group": "Stage 2", "shape": "box", "order": 1, "step": "3", "source": "S2"},
+    {"id": "check", "label": "Target Met?", "group": "Stage 3", "kind": "decision", "shape": "diamond", "order": 1, "step": "4", "source": "S3"}
+  ],
+  "edges": [
+    {"id": "E1", "from": "prep", "to": "synth", "kind": "material", "label": "Slurry", "source": "S1"},
+    {"id": "E2", "from": "synth", "to": "eval", "kind": "sequence", "label": "Catalyst batch", "source": "S2"},
+    {"id": "E3", "from": "eval", "to": "check", "kind": "data", "label": "Conversion", "source": "S3"},
+    {"id": "E4", "from": "check", "to": "prep", "kind": "recycle", "label": "Refine recipe", "source": "S4"}
+  ],
+  "uncertainties": [
+    "Synthetic demo: calcination ramp rate is not specified in the source, so no value is drawn."
+  ],
+  "assumptions": [
+    "The recycle target is the first step because the source says 'refine the recipe', not 'repeat the test'."
+  ]
+}

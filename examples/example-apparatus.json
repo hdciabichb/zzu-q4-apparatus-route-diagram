@@ -1,0 +1,60 @@
+{
+  "schema": "apparatus-route/2",
+  "mode": "apparatus",
+  "title": "固定床催化评价装置流程图",
+  "subtitle": "Synthetic demonstration rig - not a benchmark case. 合成示例装置，非赛题正式案例。",
+  "langs": "bi",
+  "sources": [
+    {"id": "S1", "locator": "demo.md L4", "quote": "高纯 N2 经质量流量计计量后进入汽化器"},
+    {"id": "S2", "locator": "demo.md L7", "quote": "汽化后的原料气自上而下通过固定床反应器"},
+    {"id": "S3", "locator": "demo.md L11", "quote": "反应器出口经冷凝器降温后进入气液分离器"},
+    {"id": "S4", "locator": "demo.md L14", "quote": "分离器顶部放空，底部液相定时取样送气相色谱"},
+    {"id": "S5", "locator": "demo.md L18", "quote": "两台 K 型热电偶分别测量床层上、下段温度"},
+    {"id": "S6", "locator": "demo.md L20", "quote": "温控仪根据热电偶信号调节加热炉功率"}
+  ],
+  "clusters": [
+    {"id": "feed", "label": "进料单元 Feed", "members": ["n2", "mfc", "vap"], "source": "S1"},
+    {"id": "reactor", "label": "反应单元 Reactor", "members": ["furnace", "bed", "tc1", "tc2", "tctrl"], "source": "S2"},
+    {"id": "sep", "label": "分离单元 Separation", "members": ["cond", "sep1", "vent"], "source": "S3"},
+    {"id": "analysis", "label": "分析单元 Analysis", "members": ["gc", "daq"], "source": "S4"}
+  ],
+  "nodes": [
+    {"id": "n2", "label": "高纯 N₂ 钢瓶", "kind": "reservoir", "shape": "cylinder", "order": 1, "count": 1, "source": "S1"},
+    {"id": "mfc", "label": "质量流量计 MFC", "kind": "instrument", "order": 2, "count": 1, "source": "S1",
+     "ports": [{"id": "in", "side": "left", "role": "气源入口"}, {"id": "out", "side": "right", "role": "出口"}]},
+    {"id": "vap", "label": "汽化器", "kind": "vessel", "shape": "cylinder", "order": 3, "count": 1, "source": "S1"},
+    {"id": "furnace", "label": "加热炉", "kind": "component", "order": 1, "count": 1, "source": "S2"},
+    {"id": "bed", "label": "固定床反应器", "kind": "vessel", "shape": "cylinder", "order": 2, "count": 1, "source": "S2",
+     "ports": [{"id": "top", "side": "top", "role": "进气口"}, {"id": "bottom", "side": "bottom", "role": "出气口"}]},
+    {"id": "tc1", "label": "热电偶 T1", "kind": "instrument", "order": 3, "count": 1, "source": "S5"},
+    {"id": "tc2", "label": "热电偶 T2", "kind": "instrument", "order": 4, "count": 1, "source": "S5"},
+    {"id": "tctrl", "label": "温控仪", "kind": "instrument", "order": 5, "count": 1, "source": "S6",
+     "ports": [{"id": "sig", "side": "left", "role": "热电偶输入"}, {"id": "pwr", "side": "right", "role": "加热输出"}]},
+    {"id": "cond", "label": "冷凝器", "kind": "vessel", "shape": "cylinder", "order": 1, "count": 1, "source": "S3"},
+    {"id": "sep1", "label": "气液分离器", "kind": "vessel", "shape": "cylinder", "order": 2, "count": 1, "source": "S3"},
+    {"id": "vent", "label": "尾气放空", "kind": "waste", "shape": "hexagon", "order": 1, "count": 1, "source": "S4"},
+    {"id": "gc", "label": "气相色谱 GC", "kind": "instrument", "order": 1, "count": 1, "source": "S4"},
+    {"id": "daq", "label": "数据采集工作站", "kind": "component", "order": 2, "count": 1, "source": "S4"}
+  ],
+  "edges": [
+    {"id": "E1", "from": "n2", "to": "mfc", "kind": "gas", "label": "N₂", "source": "S1"},
+    {"id": "E2", "from": "mfc", "to": "vap", "kind": "gas", "label": "计量后气体", "source": "S1", "from_port": "out"},
+    {"id": "E3", "from": "vap", "to": "bed", "kind": "gas", "label": "原料气", "source": "S2", "to_port": "top"},
+    {"id": "E4", "from": "bed", "to": "cond", "kind": "material", "label": "反应产物", "source": "S3", "from_port": "bottom"},
+    {"id": "E5", "from": "cond", "to": "sep1", "kind": "material", "label": "气液混合物", "source": "S3"},
+    {"id": "E6", "from": "sep1", "to": "vent", "kind": "waste", "label": "不凝气", "source": "S4"},
+    {"id": "E7", "from": "sep1", "to": "gc", "kind": "material", "label": "液相样品", "source": "S4"},
+    {"id": "E8", "from": "gc", "to": "daq", "kind": "data", "label": "色谱信号", "source": "S4"},
+    {"id": "E9", "from": "tc1", "to": "tctrl", "kind": "signal", "label": "床层上段温度", "source": "S5", "to_port": "sig", "uncertain": true},
+    {"id": "E10", "from": "tctrl", "to": "furnace", "kind": "control", "label": "加热功率", "source": "S6", "from_port": "pwr"},
+    {"id": "E11", "from": "furnace", "to": "bed", "kind": "energy", "label": "加热", "source": "S2"},
+    {"id": "E12", "from": "tc2", "to": "bed", "kind": "association", "label": "插入床层下段", "source": "S5"}
+  ],
+  "uncertainties": [
+    "来源未说明反应器出口至冷凝器的管路材质与保温方式，图中按管线连接表达，不表示具体材料。",
+    "E9 的信号线走向在同一来源段落中未明确，标为未确认虚线。"
+  ],
+  "assumptions": [
+    "按来源顺序假定物流自上而下经汽化器—反应器—冷凝器—分离器，未添加来源未提及的阀门与旁路。"
+  ]
+}

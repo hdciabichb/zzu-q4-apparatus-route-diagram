@@ -1,0 +1,14 @@
+# run outputs (binaries belong in the output directory, never in the package)
+out/
+out-*/
+/tmp/
+figure.pdf
+figure.png
+figure-detail-*/
+
+# python
+__pycache__/
+*.pyc
+
+# local previews
+preview/

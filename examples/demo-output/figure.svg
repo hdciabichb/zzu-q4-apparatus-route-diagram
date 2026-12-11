@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="724pt" height="811.77pt" viewBox="0 0 724 811.77">
+<title>固定床催化评价装置流程图 - editable apparatus/route figure</title>
+<desc>Generated from an evidence-linked JSON model. Every node, edge, label and legend entry is a named object; edit text or colours directly or edit the model and re-render.</desc>
+<g id="background"><rect x="0" y="0" width="724" height="811.77" fill="#ffffff"/></g>
+<g id="clusters">
+<g id="cluster-feed"><rect x="24" y="71.6" width="415.23" height="107" rx="6" fill="none" stroke="#7b8992" stroke-width="0.9" stroke-dasharray="5,3" opacity="0.85"/><text x="32" y="84" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" font-weight="700" fill="#5d6971" text-anchor="start" xml:space="preserve">进料单元 Feed</text></g>
+<g id="cluster-reactor"><rect x="24" y="208.6" width="599.2" height="164" rx="6" fill="none" stroke="#7b8992" stroke-width="0.9" stroke-dasharray="5,3" opacity="0.85"/><text x="32" y="221" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" font-weight="700" fill="#5d6971" text-anchor="start" xml:space="preserve">反应单元 Reactor</text></g>
+<g id="cluster-sep"><rect x="24" y="402.6" width="422" height="107" rx="6" fill="none" stroke="#7b8992" stroke-width="0.9" stroke-dasharray="5,3" opacity="0.85"/><text x="32" y="415" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" font-weight="700" fill="#5d6971" text-anchor="start" xml:space="preserve">分离单元 Separation</text></g>
+<g id="cluster-analysis"><rect x="361.2" y="539.6" width="262" height="86" rx="6" fill="none" stroke="#7b8992" stroke-width="0.9" stroke-dasharray="5,3" opacity="0.85"/><text x="369.2" y="552" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" font-weight="700" fill="#5d6971" text-anchor="start" xml:space="preserve">分析单元 Analysis</text></g>
+</g>
+<g id="edges">
+<g id="edge-E1" data-kind="gas" data-from="n2" data-to="mfc" data-source="S1">
+<path d="M 117 134.1 L 179.45 134.1" fill="none" stroke="#2f8f9d" stroke-width="1.35" stroke-dasharray="1,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="185,134.1 177.6,139.1 177.6,129.1" fill="#2f8f9d"/>
+<g id="badge-E1"><rect x="127.9" y="127.5" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#2f8f9d" stroke-width="0.8"/><text x="137.4" y="136.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#2f8f9d" text-anchor="middle" xml:space="preserve">E1</text></g>
+<g id="edge-label-E1"><rect x="149.28" y="136.47" width="19.76" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="159.16" y="146.1" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#2f8f9d" text-anchor="middle" xml:space="preserve">N2</text>
+</g>
+</g>
+<g id="edge-E2" data-kind="gas" data-from="mfc" data-to="vap" data-source="S1">
+<path d="M 278.23 134.1 L 340.68 134.1" fill="none" stroke="#2f8f9d" stroke-width="1.35" stroke-dasharray="1,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="346.23,134.1 338.83,139.1 338.83,129.1" fill="#2f8f9d"/>
+<g id="badge-E2"><rect x="289.13" y="127.5" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#2f8f9d" stroke-width="0.8"/><text x="298.63" y="136.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#2f8f9d" text-anchor="middle" xml:space="preserve">E2</text></g>
+<g id="edge-label-E2"><rect x="295.39" y="143.47" width="50" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="320.39" y="153.1" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#2f8f9d" text-anchor="middle" xml:space="preserve">计量后气体</text>
+</g>
+</g>
+<g id="edge-E3" data-kind="gas" data-from="vap" data-to="bed" data-source="S2">
+<path d="M 426.23 134.1 L 433.77 134.1 L 444.69 134.1 L 503.71 134.1 L 509.71 140.1 L 509.71 220.6 L 515.71 226.6 L 564.74 226.6 L 570.2 232.06 L 570.2 234.05" fill="none" stroke="#2f8f9d" stroke-width="1.35" stroke-dasharray="1,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="570.2,239.6 565.2,232.2 575.2,232.2" fill="#2f8f9d"/>
+<g id="badge-E3"><rect x="488.5" y="127.5" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#2f8f9d" stroke-width="0.8"/><text x="498" y="136.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#2f8f9d" text-anchor="middle" xml:space="preserve">E3</text></g>
+<g id="edge-label-E3"><rect x="484.11" y="195.84" width="33.2" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="500.71" y="205.46" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#2f8f9d" text-anchor="middle" xml:space="preserve">原料气</text>
+</g>
+</g>
+<g id="edge-E4" data-kind="material" data-from="bed" data-to="cond" data-source="S3">
+<path d="M 570.2 302.6 L 570.2 310.14 L 570.2 321.06 L 570.2 379.6 L 564.2 385.6 L 136 385.6 L 130 391.6 L 130 470.14 L 124.54 475.6 L 122.55 475.6" fill="none" stroke="#1b6ca8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="117,475.6 124.4,470.6 124.4,480.6" fill="#1b6ca8"/>
+<g id="badge-E4"><rect x="455.39" y="379" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#1b6ca8" stroke-width="0.8"/><text x="464.89" y="388.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#1b6ca8" text-anchor="middle" xml:space="preserve">E4</text></g>
+<g id="edge-label-E4"><rect x="246.98" y="369.97" width="41.6" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="267.78" y="379.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#1b6ca8" text-anchor="middle" xml:space="preserve">反应产物</text>
+</g>
+</g>
+<g id="edge-E5" data-kind="material" data-from="cond" data-to="sep1" data-source="S3">
+<path d="M 117 454.6 L 124.54 454.6 L 135.46 454.63 L 167.69 454.82 L 172 459.15 L 172 462.6 L 174.5 465.1 L 179.45 465.1" fill="none" stroke="#1b6ca8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="185,465.1 177.6,470.1 177.6,460.1" fill="#1b6ca8"/>
+<g id="badge-E5"><rect x="129.79" y="448.05" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#1b6ca8" stroke-width="0.8"/><text x="139.29" y="457.25" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#1b6ca8" text-anchor="middle" xml:space="preserve">E5</text></g>
+<g id="edge-label-E5"><rect x="138.23" y="418.17" width="50" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="163.23" y="427.79" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#1b6ca8" text-anchor="middle" xml:space="preserve">气液混合物</text>
+</g>
+</g>
+<g id="edge-E6" data-kind="waste" data-from="sep1" data-to="vent" data-source="S4">
+<path d="M 265 454.6 L 272.54 454.6 L 283.46 454.6 L 294.59 454.6 L 299 459.01 L 299 462.54 L 301.56 465.1 L 314.54 465.1 L 325.46 465.1 L 327.45 465.1" fill="none" stroke="#7a4a24" stroke-width="1.35" stroke-dasharray="3,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="333,465.1 325.6,470.1 325.6,460.1" fill="#7a4a24"/>
+<g id="badge-E6"><rect x="277.83" y="448" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#7a4a24" stroke-width="0.8"/><text x="287.33" y="457.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#7a4a24" text-anchor="middle" xml:space="preserve">E6</text></g>
+<g id="edge-label-E6"><rect x="288.12" y="467.47" width="33.2" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="304.72" y="477.1" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#7a4a24" text-anchor="middle" xml:space="preserve">不凝气</text>
+</g>
+</g>
+<g id="edge-E7" data-kind="material" data-from="sep1" data-to="gc" data-source="S4">
+<path d="M 265 475.6 L 272.54 475.6 L 278 481.06 L 278 532.6 L 284 538.6 L 355.2 538.6 L 361.2 544.6 L 361.2 586.14 L 366.66 591.6 L 368.65 591.6" fill="none" stroke="#1b6ca8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="374.2,591.6 366.8,596.6 366.8,586.6" fill="#1b6ca8"/>
+<g id="badge-E7"><rect x="268.5" y="522.73" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#1b6ca8" stroke-width="0.8"/><text x="278" y="531.93" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#1b6ca8" text-anchor="middle" xml:space="preserve">E7</text></g>
+<g id="edge-label-E7"><rect x="319.21" y="540.97" width="41.6" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="340.01" y="550.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#1b6ca8" text-anchor="middle" xml:space="preserve">液相样品</text>
+</g>
+</g>
+<g id="edge-E8" data-kind="data" data-from="gc" data-to="daq" data-source="S4">
+<path d="M 462.2 591.6 L 516.25 591.6" fill="none" stroke="#7b4b94" stroke-width="1.35" stroke-dasharray="2,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="521.8,591.6 514.4,596.6 514.4,586.6" fill="#7b4b94"/>
+<g id="badge-E8"><rect x="470.58" y="585" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#7b4b94" stroke-width="0.8"/><text x="480.08" y="594.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#7b4b94" text-anchor="middle" xml:space="preserve">E8</text></g>
+<g id="edge-label-E8"><rect x="478.35" y="600.97" width="41.6" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="499.15" y="610.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#7b4b94" text-anchor="middle" xml:space="preserve">色谱信号</text>
+</g>
+</g>
+<g id="edge-E9" data-kind="signal" data-from="tc1" data-to="tctrl" data-source="S5">
+<path d="M 125 271.1 L 195.85 271.1" fill="none" stroke="#7b4b94" stroke-width="1.35" stroke-dasharray="2,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="201.4,271.1 194,276.1 194,266.1" fill="#7b4b94"/>
+<g id="badge-E9"><rect x="138.42" y="264.5" width="19" height="13.2" rx="5.5" fill="#ffffff" stroke="#7b4b94" stroke-width="0.8"/><text x="147.92" y="273.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#7b4b94" text-anchor="middle" xml:space="preserve">E9</text></g>
+<g id="edge-label-E9"><rect x="143.17" y="280.47" width="58.4" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="172.37" y="290.1" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#7b4b94" text-anchor="middle" xml:space="preserve">床层上段温度</text>
+</g>
+</g>
+<g id="edge-E10" data-kind="control" data-from="tctrl" data-to="furnace" data-source="S6">
+<path d="M 289.4 271.1 L 360.25 271.1" fill="none" stroke="#8a5a1c" stroke-width="1.35" stroke-dasharray="9,3,2,3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="365.8,271.1 358.4,276.1 358.4,266.1" fill="#8a5a1c"/>
+<g id="badge-E10"><rect x="301.87" y="264.5" width="20.9" height="13.2" rx="5.5" fill="#ffffff" stroke="#8a5a1c" stroke-width="0.8"/><text x="312.32" y="273.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#8a5a1c" text-anchor="middle" xml:space="preserve">E10</text></g>
+<g id="edge-label-E10"><rect x="315.97" y="280.47" width="41.6" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="336.77" y="290.1" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#8a5a1c" text-anchor="middle" xml:space="preserve">加热功率</text>
+</g>
+</g>
+<g id="edge-E11" data-kind="energy" data-from="furnace" data-to="bed" data-source="S2">
+<path d="M 453.8 271.1 L 461.34 271.1 L 472.26 271.07 L 512.89 270.87 L 517.2 266.55 L 517.2 263.1 L 519.7 260.6 L 524.65 260.6" fill="none" stroke="#d1701f" stroke-width="1.35" stroke-dasharray="7,4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="530.2,260.6 522.8,265.6 522.8,255.6" fill="#d1701f"/>
+<g id="badge-E11"><rect x="468.15" y="264.44" width="20.9" height="13.2" rx="5.5" fill="#ffffff" stroke="#d1701f" stroke-width="0.8"/><text x="478.6" y="273.64" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#d1701f" text-anchor="middle" xml:space="preserve">E11</text></g>
+<g id="edge-label-E11"><rect x="492.7" y="273.28" width="24.8" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="505.1" y="282.91" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#d1701f" text-anchor="middle" xml:space="preserve">加热</text>
+</g>
+</g>
+<g id="edge-E12" data-kind="association" data-from="tc2" data-to="bed" data-source="S5">
+<path d="M 453.8 338.6 L 461.34 338.6 L 466.8 333.14 L 466.8 306.1 L 472.8 300.1 L 511.2 300.1 L 517.2 294.1 L 517.2 286.85 L 522.45 281.6 L 530.2 281.6" fill="none" stroke="#6f777f" stroke-width="1.35" stroke-dasharray="5,4" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="badge-E12"><rect x="456.35" y="305.77" width="20.9" height="13.2" rx="5.5" fill="#ffffff" stroke="#6f777f" stroke-width="0.8"/><text x="466.8" y="314.97" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.2" font-weight="700" fill="#6f777f" text-anchor="middle" xml:space="preserve">E12</text></g>
+<g id="edge-label-E12"><rect x="467.27" y="323.47" width="58.4" height="13.26" rx="2.5" fill="#ffffff" fill-opacity="0.92"/>
+<text x="496.47" y="333.1" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.4" fill="#6f777f" text-anchor="middle" xml:space="preserve">插入床层下段</text>
+</g>
+</g>
+</g>
+<g id="nodes">
+<g id="node-n2" data-kind="reservoir" data-source="S1">
+<path d="M 37 108.1 A 40 5.5 0 0 1 117 108.1 L 117 160.1 A 40 5.5 0 0 1 37 160.1 Z" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/><ellipse cx="77" cy="108.1" rx="40" ry="5.5" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-n2-l0" x="77" y="137.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">高纯 N2 钢瓶</text>
+<g id="node-n2-count"><rect x="93" y="150.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="104" y="160" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-mfc" data-kind="instrument" data-source="S1">
+<rect x="185" y="113.1" width="93.23" height="42" rx="7" fill="#eef2e4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-mfc-l0" x="231.61" y="137.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">质量流量计 MFC</text>
+<g id="node-mfc-count"><rect x="254.23" y="140.1" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="265.23" y="149.5" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-vap" data-kind="vessel" data-source="S1">
+<path d="M 346.23 108.1 A 40 5.5 0 0 1 426.23 108.1 L 426.23 160.1 A 40 5.5 0 0 1 346.23 160.1 Z" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/><ellipse cx="386.23" cy="108.1" rx="40" ry="5.5" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-vap-l0" x="386.23" y="137.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">汽化器</text>
+<g id="node-vap-count"><rect x="402.23" y="150.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="413.23" y="160" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-furnace" data-kind="component" data-source="S2">
+<rect x="365.8" y="250.1" width="88" height="42" rx="1.2" fill="#efe9f6" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-furnace-l0" x="409.8" y="274.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">加热炉</text>
+<g id="node-furnace-count"><rect x="429.8" y="277.1" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="440.8" y="286.5" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-bed" data-kind="vessel" data-source="S2">
+<path d="M 530.2 245.1 A 40 5.5 0 0 1 610.2 245.1 L 610.2 297.1 A 40 5.5 0 0 1 530.2 297.1 Z" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/><ellipse cx="570.2" cy="245.1" rx="40" ry="5.5" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-bed-l0" x="570.2" y="274.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">固定床反应器</text>
+<g id="node-bed-count"><rect x="586.2" y="287.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="597.2" y="297" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-tc1" data-kind="instrument" data-source="S5">
+<rect x="37" y="250.1" width="88" height="42" rx="7" fill="#eef2e4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-tc1-l0" x="81" y="274.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">热电偶 T1</text>
+<g id="node-tc1-count"><rect x="101" y="277.1" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="112" y="286.5" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-tc2" data-kind="instrument" data-source="S5">
+<rect x="365.8" y="317.6" width="88" height="42" rx="7" fill="#eef2e4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-tc2-l0" x="409.8" y="342.07" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">热电偶 T2</text>
+<g id="node-tc2-count"><rect x="429.8" y="344.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="440.8" y="354" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-tctrl" data-kind="instrument" data-source="S6">
+<rect x="201.4" y="250.1" width="88" height="42" rx="7" fill="#eef2e4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-tctrl-l0" x="245.4" y="274.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">温控仪</text>
+<g id="node-tctrl-count"><rect x="265.4" y="277.1" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="276.4" y="286.5" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-cond" data-kind="vessel" data-source="S3">
+<path d="M 37 439.1 A 40 5.5 0 0 1 117 439.1 L 117 491.1 A 40 5.5 0 0 1 37 491.1 Z" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/><ellipse cx="77" cy="439.1" rx="40" ry="5.5" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-cond-l0" x="77" y="468.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">冷凝器</text>
+<g id="node-cond-count"><rect x="93" y="481.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="104" y="491" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-vent" data-kind="waste" data-source="S4">
+<polygon points="343,444.1 423,444.1 433,465.1 423,486.1 343,486.1 333,465.1" fill="#f4ece4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-vent-l0" x="383" y="468.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">尾气放空</text>
+<g id="node-vent-count"><rect x="409" y="471.1" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="420" y="480.5" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-sep1" data-kind="vessel" data-source="S3">
+<path d="M 185 439.1 A 40 5.5 0 0 1 265 439.1 L 265 491.1 A 40 5.5 0 0 1 185 491.1 Z" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/><ellipse cx="225" cy="439.1" rx="40" ry="5.5" fill="#e4eff3" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-sep1-l0" x="225" y="468.57" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">气液分离器</text>
+<g id="node-sep1-count"><rect x="241" y="481.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="252" y="491" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-gc" data-kind="instrument" data-source="S4">
+<rect x="374.2" y="570.6" width="88" height="42" rx="7" fill="#eef2e4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-gc-l0" x="418.2" y="595.07" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">气相色谱 GC</text>
+<g id="node-gc-count"><rect x="438.2" y="597.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="449.2" y="607" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+<g id="node-daq" data-kind="component" data-source="S4">
+<rect x="521.8" y="570.6" width="88.4" height="42" rx="1.2" fill="#eef2e4" stroke="#7b8992" stroke-width="1.05"/>
+<text id="node-daq-l0" x="566" y="595.07" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="10.2" fill="#1f2a33" text-anchor="middle" xml:space="preserve">数据采集工作站</text>
+<g id="node-daq-count"><rect x="586.2" y="597.6" width="22" height="13" rx="6.5" fill="#ffffff" stroke="#7b8992" stroke-width="0.7"/><text x="597.2" y="607" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="7.4" fill="#5d6971" text-anchor="middle" xml:space="preserve">×1</text></g>
+</g>
+</g>
+<g id="legend"><g id="legend-frame"><line x1="20" y1="659.6" x2="704" y2="659.6" stroke="#dfe5e8" stroke-width="0.8"/><text x="20" y="670.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.8" font-weight="700" fill="#1f2a33" text-anchor="start" xml:space="preserve">图例 Legend</text></g>
+<g id="legend-kind-gas"><line x1="22" y1="679.6" x2="44" y2="679.6" stroke="#2f8f9d" stroke-width="1.35" stroke-dasharray="1,3"/>
+<polygon points="44,679.6 37.8,683.8 37.8,675.4" fill="#2f8f9d"/>
+<text x="49" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">气路 Gas</text></g>
+<g id="legend-kind-material"><line x1="100.87" y1="679.6" x2="122.87" y2="679.6" stroke="#1b6ca8" stroke-width="1.35"/>
+<polygon points="122.87,679.6 116.67,683.8 116.67,675.4" fill="#1b6ca8"/>
+<text x="127.87" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">物料 Material</text></g>
+<g id="legend-kind-waste"><line x1="198.47" y1="679.6" x2="220.47" y2="679.6" stroke="#7a4a24" stroke-width="1.35" stroke-dasharray="3,3"/>
+<polygon points="220.47,679.6 214.27,683.8 214.27,675.4" fill="#7a4a24"/>
+<text x="225.47" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">废料 Waste</text></g>
+<g id="legend-kind-data"><line x1="287.79" y1="679.6" x2="309.79" y2="679.6" stroke="#7b4b94" stroke-width="1.35" stroke-dasharray="2,3"/>
+<polygon points="309.79,679.6 303.59,683.8 303.59,675.4" fill="#7b4b94"/>
+<text x="314.79" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">数据 Data</text></g>
+<g id="legend-kind-signal"><line x1="370.79" y1="679.6" x2="392.79" y2="679.6" stroke="#7b4b94" stroke-width="1.35" stroke-dasharray="2,3"/>
+<polygon points="392.79,679.6 386.59,683.8 386.59,675.4" fill="#7b4b94"/>
+<text x="397.79" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">信号 Signal</text></g>
+<g id="legend-kind-control"><line x1="459.63" y1="679.6" x2="481.63" y2="679.6" stroke="#8a5a1c" stroke-width="1.35" stroke-dasharray="9,3,2,3"/>
+<polygon points="481.63,679.6 475.43,683.8 475.43,675.4" fill="#8a5a1c"/>
+<text x="486.63" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">控制 Control</text></g>
+<g id="legend-kind-energy"><line x1="554.14" y1="679.6" x2="576.14" y2="679.6" stroke="#d1701f" stroke-width="1.35" stroke-dasharray="7,4"/>
+<polygon points="576.14,679.6 569.94,683.8 569.94,675.4" fill="#d1701f"/>
+<text x="581.14" y="682.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">能量 Energy</text></g>
+<g id="legend-kind-association"><line x1="22" y1="692.13" x2="44" y2="692.13" stroke="#6f777f" stroke-width="1.35" stroke-dasharray="5,4"/>
+<text x="49" y="695.13" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">关联 Association</text></g>
+<g id="legend-kind-uncertain"><line x1="132.84" y1="692.13" x2="154.84" y2="692.13" stroke="#5d6971" stroke-width="1.35" stroke-dasharray="4,4"/>
+<text x="159.84" y="695.13" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" text-anchor="start" xml:space="preserve">未确认 uncertain</text></g>
+<text x="22" y="715.65" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E1 · 气路 Gas · 高纯 N2 钢瓶 → 质量流量计 MFC（N2）</text>
+<text x="22" y="727.18" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E2 · 气路 Gas · 质量流量计 MFC → 汽化器（计量后气体）</text>
+<text x="22" y="738.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E3 · 气路 Gas · 汽化器 → 固定床反应器（原料气）</text>
+<text x="22" y="750.22" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E4 · 物料 Material · 固定床反应器 → 冷凝器（反应产物）</text>
+<text x="22" y="761.75" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E5 · 物料 Material · 冷凝器 → 气液分离器（气液混合物）</text>
+<text x="22" y="773.27" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E6 · 废料 Waste · 气液分离器 → 尾气放空（不凝气）</text>
+<text x="372" y="715.65" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E7 · 物料 Material · 气液分离器 → 气相色谱 GC（液相样品）</text>
+<text x="372" y="727.18" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E8 · 数据 Data · 气相色谱 GC → 数据采集工作站（色谱信号）</text>
+<text x="372" y="738.7" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E9 · 信号 Signal · 热电偶 T1 → 温控仪（床层上段温度） ?</text>
+<text x="372" y="750.22" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E10 · 控制 Control · 温控仪 → 加热炉（加热功率）</text>
+<text x="372" y="761.75" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E11 · 能量 Energy · 加热炉 → 固定床反应器（加热）</text>
+<text x="372" y="773.27" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.6" fill="#5d6971" xml:space="preserve">E12 · 关联 Association · 热电偶 T2 → 固定床反应器（插入床层下段）</text>
+</g>
+<g id="notes">
+<text x="22" y="803.18" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.2" fill="#5d6971" xml:space="preserve">假设 Assumption：按来源顺序假定物流自上而下经汽化器—反应器—冷凝器—分离器，未添加来源未提及的阀门与旁路。</text>
+<text x="22" y="792.19" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="8.2" fill="#5d6971" xml:space="preserve">不确定 Uncertain：来源未说明反应器出口至冷凝器的管路材质与保温方式，图中按管线连接表达，不表示具体材料。；E9 的信号线走向在同一来源段落中未明确，标为未确认虚线。</text>
+</g>
+<g id="title"><text x="24" y="30" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="17" font-weight="700" fill="#1f2a33" text-anchor="start" xml:space="preserve">固定床催化评价装置流程图</text>
+<text x="24" y="44" font-family="'Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','PingFang SC','WenQuanYi Zen Hei','SimHei','Hiragino Sans GB','Arial Unicode MS',sans-serif" font-size="9.6" fill="#5d6971" text-anchor="start" xml:space="preserve">Synthetic demonstration rig - not a benchmark case. 合成示例装置，非赛题正式案例。</text>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "schema": "apparatus-route/2",
+  "mode": "route",
+  "title": "技术路线图（泳道示例）",
+  "subtitle": "Synthetic route demo with swimlanes, a parallel branch, a decision and one recycle loop. 合成示例，非赛题正式案例。",
+  "langs": "bi",
+  "sources": [
+    {"id": "S1", "locator": "route-demo.md L5", "quote": "前驱体按化学计量比溶于去离子水"},
+    {"id": "S2", "locator": "route-demo.md L9", "quote": "180 °C 水热 12 h 后离心、洗涤、60 °C 干燥"},
+    {"id": "S3", "locator": "route-demo.md L13", "quote": "干燥粉体一部分用于 XRD / SEM 表征"},
+    {"id": "S4", "locator": "route-demo.md L17", "quote": "另一部分制成电极，进行 CV 与恒流充放电测试"},
+    {"id": "S5", "locator": "route-demo.md L22", "quote": "比容量低于 300 mAh/g 时返回调整前驱体配比"},
+    {"id": "S6", "locator": "route-demo.md L25", "quote": "达标后整理数据并撰写论文"}
+  ],
+  "lanes": [
+    {"id": "prep", "label": "材料制备 Materials"},
+    {"id": "eval", "label": "性能评价 Evaluation"}
+  ],
+  "nodes": [
+    {"id": "mix", "label": "前驱体配制", "kind": "step", "lane": "prep", "order": 1, "step": "1", "source": "S1"},
+    {"id": "hydro", "label": "水热反应 180 °C / 12 h", "kind": "step", "lane": "prep", "order": 2, "step": "2", "source": "S2"},
+    {"id": "wash", "label": "离心洗涤与干燥", "kind": "step", "lane": "prep", "order": 3, "step": "3", "source": "S2"},
+    {"id": "xrd", "label": "XRD / SEM 表征", "kind": "operation", "lane": "prep", "order": 4, "step": "4a", "source": "S3"},
+    {"id": "elec", "label": "电极制备", "kind": "step", "lane": "eval", "order": 1, "step": "4b", "source": "S4"},
+    {"id": "cv", "label": "循环伏安测试", "kind": "operation", "lane": "eval", "order": 2, "step": "5", "source": "S4"},
+    {"id": "gcd", "label": "恒流充放电测试", "kind": "operation", "lane": "eval", "order": 3, "step": "6", "source": "S4"},
+    {"id": "judge", "label": "比容量 ≥ 300 mAh/g ?", "kind": "decision", "lane": "eval", "order": 4, "step": "7", "source": "S5"},
+    {"id": "data", "label": "数据整理与论文撰写", "kind": "milestone", "lane": "eval", "order": 5, "step": "8", "source": "S6"}
+  ],
+  "edges": [
+    {"id": "E1", "from": "mix", "to": "hydro", "kind": "sequence", "source": "S1"},
+    {"id": "E2", "from": "hydro", "to": "wash", "kind": "sequence", "source": "S2"},
+    {"id": "E3", "from": "wash", "to": "xrd", "kind": "branch", "label": "表征样", "source": "S3"},
+    {"id": "E4", "from": "wash", "to": "elec", "kind": "material", "label": "电极粉体", "source": "S4"},
+    {"id": "E5", "from": "elec", "to": "cv", "kind": "sequence", "source": "S4"},
+    {"id": "E6", "from": "cv", "to": "gcd", "kind": "sequence", "source": "S4"},
+    {"id": "E7", "from": "gcd", "to": "judge", "kind": "data", "label": "比容量", "source": "S5"},
+    {"id": "E8", "from": "judge", "to": "data", "kind": "sequence", "label": "达标", "source": "S6"},
+    {"id": "E9", "from": "judge", "to": "mix", "kind": "recycle", "label": "未达标：调整配比", "source": "S5"},
+    {"id": "E10", "from": "xrd", "to": "data", "kind": "data", "label": "结构数据", "source": "S3"}
+  ],
+  "uncertainties": [
+    "来源未给出循环次数的上限，图中只表达“未达标则回退”，不表示无限循环。",
+    "XRD/SEM 与电化学测试的先后顺序在来源中为并列关系，图中以并行分支表达。"
+  ],
+  "assumptions": [
+    "“达标”判据取来源中的 300 mAh/g，未补充其他电化学指标。"
+  ]
+}
